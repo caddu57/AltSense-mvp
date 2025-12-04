@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+
+# Evita crash com Torch
+numpy<2.0
+
+# PyTorch CPU compatível com transformers 4.38
+torch==2.1.2+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Compatível com BLIP-base e Torch 2.1
+transformers==4.38.2
